@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a3329"/>
+      <stop offset="55%" stop-color="#104735"/>
+      <stop offset="100%" stop-color="#18634c"/>
+    </linearGradient>
+    <linearGradient id="panelOut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14493d"/>
+      <stop offset="100%" stop-color="#0c332a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="1090" cy="56" r="190" fill="#cafa87" opacity="0.10"/>
+  <circle cx="740" cy="360" r="150" fill="#218264" opacity="0.24"/>
+
+  <!-- Colibri Labs Pill -->
+  <g transform="translate(52, 38)">
+    <rect width="342" height="36" rx="18" fill="#0d5846" stroke="#359479" stroke-width="1.5"/>
+    <g transform="translate(10, 6) scale(0.6)">
+      <rect width="40" height="40" rx="10" fill="#104735"/>
+      <path d="M5 8L26 17L16 21Z M16 22L28 16L36 16L29 19L12 33Z" fill="#cafa87"/>
+      <path d="M14 6L24 10L26 16Z" fill="#ffffff"/>
+    </g>
+    <text x="44" y="23" fill="#cafa87" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">COLIBRI LABS · SELLER CALCULATOR</text>
+  </g>
+
+  <!-- Title + Icon -->
+  <g transform="translate(52, 96)">
+    <rect width="74" height="74" rx="19" fill="#155d47" stroke="#cafa87" stroke-width="2"/>
+    <rect x="14" y="16" width="46" height="16" rx="5" fill="#cafa87"/>
+    <rect x="14" y="40" width="20" height="18" rx="5" fill="#ffffff"/>
+    <rect x="40" y="40" width="20" height="18" rx="5" fill="#9ee2c8"/>
+    <text x="94" y="52" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">Bundle or Split?</text>
+    <rect x="478" y="20" width="66" height="29" rx="14.5" fill="#cafa87"/>
+    <text x="511" y="39" text-anchor="middle" fill="#0a3329" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800">FREE</text>
+  </g>
+
+  <!-- Taglines EN + RU (constrained cleanly before x=772) -->
+  <text x="52" y="204" fill="#eef9f4" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">How many items must sell separately to beat</text>
+  <text x="52" y="230" fill="#eef9f4" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">a single cash offer for your entire bundle?</text>
+  <text x="52" y="262" fill="#b4decfe6" fill-opacity="0.92" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400">Пакетом или поштучно: точный порог продаж в лучшем и худшем</text>
+  <text x="52" y="283" fill="#b4decfe6" fill-opacity="0.92" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400">порядке с интерактивным ползунком частичной распродажи</text>
+
+  <!-- Feature Pills Bottom Left -->
+  <g transform="translate(52, 316)" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="166" height="36" rx="11" fill="#09382d" stroke="#3c977c"/>
+    <text x="83" y="23" text-anchor="middle" fill="#cafa87">connect-src 'none'</text>
+
+    <rect x="178" y="0" width="152" height="36" rx="11" fill="#09382d" stroke="#3c977c"/>
+    <text x="254" y="23" text-anchor="middle" fill="#ffffff">7 Languages</text>
+
+    <rect x="342" y="0" width="162" height="36" rx="11" fill="#09382d" stroke="#3c977c"/>
+    <text x="423" y="23" text-anchor="middle" fill="#ffffff">2 to 50 Lot Items</text>
+
+    <rect x="516" y="0" width="166" height="36" rx="11" fill="#09382d" stroke="#3c977c"/>
+    <text x="599" y="23" text-anchor="middle" fill="#ffffff">Exact Cent Math</text>
+  </g>
+
+  <!-- Right Floating Calculator Result Mockup -->
+  <g transform="translate(778, 44)">
+    <rect width="370" height="312" rx="24" fill="url(#panelOut)" stroke="#8ad3b9" stroke-width="2"/>
+    <text x="26" y="38" fill="#bfddcc" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">SALES NEEDED · ПОРОГ ПРОДАЖ</text>
+    <text x="26" y="92" fill="#d0f996" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="50" font-weight="800">2–4 of 4</text>
+    <text x="26" y="120" fill="#e8f6ef" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">2 sales if priciest go first · 4 if cheapest first</text>
+
+    <line x1="26" y1="142" x2="344" y2="142" stroke="#3d655e" stroke-width="1.5"/>
+
+    <text x="26" y="168" fill="#c9e6db" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">What if only 2 / 4 items sell?</text>
+    <rect x="26" y="180" width="318" height="8" rx="4" fill="#28574b"/>
+    <rect x="26" y="180" width="160" height="8" rx="4" fill="#cafa87"/>
+    <circle cx="186" cy="184" r="9" fill="#d0f996" stroke="#0c332a" stroke-width="2"/>
+
+    <text x="26" y="218" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="700">1,300 … 3,200</text>
+    <text x="26" y="238" fill="#bfddcc" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5">Difference vs. 3,000 bundle: -1,700 … +200</text>
+
+    <rect x="26" y="254" width="318" height="40" rx="11" fill="#235045"/>
+    <text x="185" y="279" text-anchor="middle" fill="#d0f996" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13.5" font-weight="700">If all 4 sell: 4,500 (+1,500 vs bundle)</text>
+  </g>
+</svg>

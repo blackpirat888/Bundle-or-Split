@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350">
+  <rect width="1200" height="350" rx="24" fill="#f5f6f1" stroke="#d5dfd9" stroke-width="2"/>
+
+  <!-- Step 1 -->
+  <g transform="translate(28, 26)">
+    <rect width="360" height="298" rx="18" fill="#ffffff" stroke="#d4dfd9" stroke-width="1.5"/>
+    <rect x="20" y="20" width="76" height="28" rx="14" fill="#e4f3ee"/>
+    <text x="58" y="39" text-anchor="middle" fill="#104735" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800">STEP 01</text>
+    <text x="20" y="76" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">Net Take-Home Inputs</text>
+    <text x="20" y="100" fill="#4f6961" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">Чистые суммы на руки (2–50 вещей)</text>
+
+    <rect x="20" y="118" width="320" height="106" rx="12" fill="#f7f9f6" stroke="#dce4df"/>
+    <text x="34" y="144" fill="#142e2a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700">Bundle Offer:   3000.00</text>
+    <text x="34" y="168" fill="#142e2a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700">Items 1..4:     2000 · 1200 · 800 · 500</text>
+    <text x="34" y="192" fill="#126b55" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">• Deduct fees, packing &amp; shipping once</text>
+    <text x="34" y="212" fill="#126b55" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">• Integer-cent precision (zero float drift)</text>
+
+    <rect x="20" y="240" width="320" height="40" rx="11" fill="#104735"/>
+    <text x="180" y="265" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Works in Any Currency · Zero Sign-Up</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(420, 26)">
+    <rect width="360" height="298" rx="18" fill="#ffffff" stroke="#d4dfd9" stroke-width="1.5"/>
+    <rect x="20" y="20" width="76" height="28" rx="14" fill="#e4f3ee"/>
+    <text x="58" y="39" text-anchor="middle" fill="#104735" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800">STEP 02</text>
+    <text x="20" y="76" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">Best vs. Worst Order</text>
+    <text x="20" y="100" fill="#4f6961" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">Диапазон от дорогих к дешёвым</text>
+
+    <rect x="20" y="118" width="320" height="106" rx="12" fill="#f7f9f6" stroke="#dce4df"/>
+    <text x="34" y="146" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Best case: priciest items sell first ({k})</text>
+    <text x="34" y="170" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Worst case: cheapest sell first ({n} of {m})</text>
+    <text x="34" y="194" fill="#126b55" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Flags ties &amp; unbeatable bundle offers</text>
+
+    <rect x="20" y="240" width="320" height="40" rx="11" fill="#175742"/>
+    <text x="180" y="265" text-anchor="middle" fill="#cafa87" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Prefix-Sum Min/Max Threshold Solver</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(812, 26)">
+    <rect width="360" height="298" rx="18" fill="#ffffff" stroke="#d4dfd9" stroke-width="1.5"/>
+    <rect x="20" y="20" width="76" height="28" rx="14" fill="#e4f3ee"/>
+    <text x="58" y="39" text-anchor="middle" fill="#104735" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800">STEP 03</text>
+    <text x="20" y="76" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">Partial Sell-Through</text>
+    <text x="20" y="100" fill="#4f6961" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">Ползунок «А если купят только часть?»</text>
+
+    <rect x="20" y="118" width="320" height="106" rx="12" fill="#f7f9f6" stroke="#dce4df"/>
+    <text x="34" y="146" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Drag 0..N sold items interactively</text>
+    <text x="34" y="170" fill="#142e2a" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Live min…max cash spread &amp; delta</text>
+    <text x="34" y="194" fill="#126b55" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Unsold items remain in your inventory</text>
+
+    <rect x="20" y="240" width="320" height="40" rx="11" fill="#104735"/>
+    <text x="180" y="265" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">7 Languages · 100% On-Device</text>
+  </g>
+</svg>
